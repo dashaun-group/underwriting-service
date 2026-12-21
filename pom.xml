@@ -15,7 +15,7 @@
     <name>underwriting-service</name>
     <description>Risk assessment and underwriting rules</description>
     <properties>
-        <java.version>1.8</java.version>
+        <java.version>11</java.version>
     </properties>
     <dependencyManagement>
         <dependencies>
